@@ -55,6 +55,8 @@ public class AuthController {
         );
         userRepository.save(user);
 
+        int a = 1;
+        
         return ResponseEntity.ok(toUserInfo(user));
     }
 
